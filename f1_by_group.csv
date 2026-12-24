@@ -1,0 +1,6 @@
+group,random,rolling_z,seasonal_mad,cusum,half_space_trees,rolling_z+cal,seasonal_mad+cal,cusum+cal,half_space_trees+cal
+realAWSCloudwatch,0.151,0.242,0.123,0.188,0.339,0.302,0.337,0.640,0.364
+realAdExchange,0.000,0.600,0.000,0.000,0.125,0.500,0.449,0.250,0.250
+realKnownCause,0.078,0.194,0.216,0.048,0.229,0.303,0.270,0.214,0.343
+realTraffic,0.057,0.125,0.000,0.000,0.273,0.400,0.000,0.235,0.364
+realTweets,0.079,0.353,0.024,0.190,0.341,0.257,0.250,0.320,0.224
